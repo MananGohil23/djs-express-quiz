@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="quizstyle.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Quizz</h1>
+
+    <div class="timers">
+        <p>Quiz Timer: <span id="quizTimer">60</span>s</p>
+        <p>Question Timer: <span id="questionTimer">20</span>s</p>
+    </div>
+
+    <div class="quiz-box">
+        <h2 id="question">
+            Question
+        </h2>
+
+        <div id="options" class="options">
+            <button class="option-btn">Option 1</button>
+            <button class="option-btn">Option 2</button>
+            <button class="option-btn">Option 3</button>
+            <button class="option-btn">Option 4</button>
+        </div>
+
+    </div>
+
+    <div id="result" class="result hidden">
+        <h2>Quiz Completed 🎉</h2>
+        <p>Your Score: <span id="score"></span></p>
+    </div>
+
+</div>
+<script src="quizcode.js"></script>
+</body>
+</html>
